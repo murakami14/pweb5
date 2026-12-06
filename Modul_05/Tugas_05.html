@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Alumni UNIKU</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet_tugas_05.css">
+</head>
+<body>
+
+  <div class="halaman">
+
+    <header class="header">
+      <h1>Galeri Alumni UNIKU</h1>
+      <p>Fakultas Ilmu Komputer, Universitas Kuningan</p>
+    </header>
+
+    <nav class="menu" aria-label="Menu utama">
+      <ul>
+        <li><a href="http://127.0.0.1:5500/Modul_04/Tugas_04.html#alumni">Home</a></li>
+      </ul>
+    </nav>
+
+    <main class="isi" id="galeri">
+      <div class="gallery">
+      <img src="gambar/alumni1.jpg" alt="Arthur Morgan">
+      <img src="gambar/alumni2.jpg" alt="Rebecca Chambers">
+      <img src="gambar/alumni3.jpg" alt="Leon S Kennedy">
+      <img src="gambar/alumni4.jpg" alt="Sherry Birkin">
+      <img src="gambar/alumni5.jpg" alt="Nathan Drake">
+      <img src="gambar/alumni6.jpg" alt="Lara Croft">
+      <img src="gambar/alumni7.jpg" alt="Claire Redfield">
+      <img src="gambar/alumni8.jpg" alt="Ada Wong">
+</div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Fakultas Ilmu Komputer, Universitas Kuningan</p>
+    </footer>
+
+  </div>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Foto alumni">
+    <div class="modal-isi">
+      <img id="modal-img" src="" alt="">
+      <p id="modal-teks"></p>
+      <button type="button" id="tutup">Close</button>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script_tugas_05.js"></script>
+</body>
+</html>
